@@ -3,9 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Claire — LLM post-training, verifiable reward, reinforcement learning, tool-using agents, and multimodal learning.">
+    <meta name="description" content="Claire — M.S. student at Tsinghua University. LLM post-training, verifiable reward, tool-using agents, generative recommendation, multimodal learning, and speech/audio.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wonderfulclaire.github.io/academic-homepage/">
     <meta property="og:title" content="Claire · Academic Homepage">
-    <meta property="og:description" content="MSc Student @ Tsinghua · LLM Post-training · Reinforcement Learning · Agents">
+    <meta property="og:description" content="M.S. Student @ Tsinghua · LLM Post-training · Agents · Generative Recommendation · Speech &amp; Audio">
+    <link rel="canonical" href="https://wonderfulclaire.github.io/academic-homepage/">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f1320'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='-apple-system,Segoe UI,sans-serif' font-size='34' font-weight='700' fill='%2366e3d0'%3EC%3C/text%3E%3C/svg%3E">
     <title>Claire · Academic Homepage</title>
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -26,12 +30,12 @@
         <!-- HERO -->
         <section class="hero">
             <div class="hero__inner">
-                <p class="hero__eyebrow">MSc Student @ Tsinghua · GitHub @WonderfulClaire</p>
+                <p class="hero__eyebrow">M.S. Student @ Tsinghua · GitHub @WonderfulClaire</p>
                 <h1 class="hero__title">Claire</h1>
                 <p class="hero__tagline">Studying how models learn from feedback and use tools:<br>
                     <strong>LLM post-training</strong>, <strong>reinforcement learning</strong>, and <strong>agents</strong>.</p>
-                <p class="hero__sub">MSc student at Tsinghua University, based in Shenzhen.
-                    I connect training and evaluation with multimodal learning and speech/audio processing.</p>
+                <p class="hero__sub">M.S. student at Tsinghua University, based in Shenzhen.
+                    I connect training and evaluation with generative recommendation, multimodal learning, and speech/audio processing.</p>
                 <div class="hero__cta">
                     <a class="btn btn--primary" href="#projects">View Projects</a>
                     <a class="btn btn--ghost" href="https://github.com/WonderfulClaire" target="_blank" rel="noopener">GitHub ↗</a>
@@ -43,9 +47,9 @@
         <section id="about" class="section">
             <h2 class="section__title">About</h2>
             <div class="prose">
-                <p>My current work focuses on <strong>LLM post-training and tool-using agents</strong>: verifiable reward, reward hacking, harness generalization, training diagnostics, and reproducible evaluation.</p>
+                <p>My current work focuses on <strong>verifiable LLM post-training, tool-using agents, generative recommendation, and speech enhancement</strong>: reward verification, reward hacking, harness generalization, candidate attribution, and reproducible evaluation.</p>
                 <p>I work through small, reproducible experiments before making larger claims.
-                    My public repositories include synthetic-data training studies, distributed gradient checks,
+                    My public repositories include foundation-model mechanism studies, synthetic-data training studies, distributed gradient checks,
                     learning implementations, and application prototypes.</p>
                 <p>Speech enhancement and microphone-array processing remain part of my research foundation.
                     I am interested in how signal processing, representation learning, and distributed computation connect.</p>
@@ -57,11 +61,12 @@
             <h2 class="section__title">Research Interests</h2>
             <ul class="tags">
                 <li>LLM Post-training: SFT, Preference Learning &amp; RL</li>
-                <li>Tool-Using Agents &amp; Evaluation</li>
-                <li>Synthetic Data &amp; Learning Diagnostics</li>
+                <li>Tool-Using Agents &amp; Verifiable Evaluation</li>
+                <li>Generative Recommendation</li>
+                <li>Speech Enhancement &amp; Array Signal Processing</li>
                 <li>Multimodal Representation Learning</li>
+                <li>Synthetic Data &amp; Learning Diagnostics</li>
                 <li>Distributed Training</li>
-                <li>Speech, Audio &amp; Array Signal Processing</li>
             </ul>
         </section>
 
@@ -70,8 +75,8 @@
             <h2 class="section__title">Featured Projects</h2>
             <div class="grid">
                 <article class="card">
-                    <h3>K3 Agentic Post-Training Lab</h3><p>A reproducible harness-to-training stack: secure verifier, reward-hacking cases, history/tool-schema ablations, LoRA-SFT, environment-owned GRPO, and bounded AutoResearch with held-out examiner isolation.</p>
-                    <a class="card__link" href="https://github.com/WonderfulClaire/kimi-k3-deep-dive" target="_blank" rel="noopener">Explore K3 Post-Training Lab ↗</a>
+                    <h3>Kimi K3 · Deep Dive &amp; Lab</h3><p>Source-grounded foundation-model study (KDA memory, AttnRes, MoE routing, pre-training &amp; systems) with runnable NumPy experiments, paired with a verifiable agentic post-training lab (secure verifier, reward hacking, LoRA-SFT, GRPO, and bounded AutoResearch).</p>
+                    <a class="card__link" href="https://github.com/WonderfulClaire/kimi-k3-deep-dive" target="_blank" rel="noopener">Explore Kimi K3 Deep Dive &amp; Lab ↗</a>
                 </article>
                 <article class="card">
                     <h3>5G Diagnostic Agent</h3><p>Multi-turn diagnosis with evidence-gated tools, LoRA-SFT/GRPO training, harness generalization, and offline reward-alignment auditing. Reports separate synthetic-data gains from unverified real-network performance.</p>
@@ -82,7 +87,7 @@
                     <a class="card__link" href="https://github.com/WonderfulClaire/BLM-Multimodal-Audit" target="_blank" rel="noopener">Explore BLM Multimodal Audit ↗</a>
                 </article>
                 <article class="card">
-                    <h3>RL From Scratch</h3><p>Mathematical notes and executable implementations from Bellman equations to PPO, DPO, GRPO, verifiable reward, and reward-hacking mechanics. Includes a minimal experiment showing how a bad reward can reinforce exploit strategies.</p>
+                    <h3>RL From Scratch</h3><p>12 chapters of mathematical notes and executable implementations from Bellman equations to PPO, DPO, GRPO, verifiable reward, and reward-hacking mechanics. Includes a minimal experiment showing how a bad reward can reinforce exploit strategies.</p>
                     <a class="card__link" href="https://github.com/WonderfulClaire/rl-from-scratch" target="_blank" rel="noopener">Explore RL From Scratch ↗</a>
                 </article>
                 <article class="card">
@@ -105,10 +110,11 @@
             <div class="prose">
                 <p>These are repository experiment records, not peer-reviewed publication claims.
                     Each report states its data, protocol, results, and limits.</p>
-                <p><a href="https://github.com/WonderfulClaire/kimi-k3-deep-dive/blob/main/docs/experiments.md">K3 Lab: verifiable reward, reward hacking, history/harness ablation and SFT→GRPO protocol</a></p>
-                <p><a href="https://github.com/WonderfulClaire/5G-Diagnostic-Agent/blob/main/docs/EXPERIMENT_PROTOCOL.md">5G Agent: training protocol, harness generalization and reward-alignment audit</a></p>
-                <p><a href="https://github.com/WonderfulClaire/BLM-Multimodal-Audit/blob/main/reports/distributed/20260915/REPORT.md">Multimodal training: distributed gradient checks and communication experiments</a></p>
-                <p><a href="https://github.com/WonderfulClaire/HearWeave/blob/main/docs/beambench.md">HearWeave: synthetic delay-and-sum versus MVDR benchmark</a></p>
+                <p><a href="https://github.com/WonderfulClaire/kimi-k3-deep-dive/blob/main/reports/mechanisms/REPORT.md" target="_blank" rel="noopener">Kimi K3 mechanisms: numerical verification of KDA, AttnRes, MoE routing, and system cost ledger</a></p>
+                <p><a href="https://github.com/WonderfulClaire/kimi-k3-deep-dive/blob/main/docs/experiments.md" target="_blank" rel="noopener">K3 Lab: verifiable reward, reward hacking, history/harness ablation and SFT→GRPO protocol</a></p>
+                <p><a href="https://github.com/WonderfulClaire/5G-Diagnostic-Agent/blob/main/docs/EXPERIMENT_PROTOCOL.md" target="_blank" rel="noopener">5G Agent: training protocol, harness generalization and reward-alignment audit</a></p>
+                <p><a href="https://github.com/WonderfulClaire/BLM-Multimodal-Audit/blob/main/reports/distributed/20260915/REPORT.md" target="_blank" rel="noopener">Multimodal training: distributed gradient checks and communication experiments</a></p>
+                <p><a href="https://github.com/WonderfulClaire/HearWeave/blob/main/docs/beambench.md" target="_blank" rel="noopener">HearWeave: synthetic delay-and-sum versus MVDR benchmark</a></p>
             </div>
         </section>
 
@@ -117,6 +123,8 @@
             <h2 class="section__title">Contact</h2>
             <ul class="contact">
                 <li><span>GitHub</span><a href="https://github.com/WonderfulClaire" target="_blank" rel="noopener">@WonderfulClaire</a></li>
+                <li><span>ORCID</span><a href="https://orcid.org/0009-0007-5311-0122" target="_blank" rel="noopener">0009-0007-5311-0122</a></li>
+                <li><span>X</span><a href="https://x.com/ClaireWangke" target="_blank" rel="noopener">@ClaireWangke</a></li>
                 <li><span>Email</span><a href="mailto:wk1924321@163.com">wk1924321@163.com</a></li>
             </ul>
         </section>
